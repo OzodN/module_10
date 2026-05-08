@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: module_10
+
+  mongodb:
+    uri: mongodb://localhost:27017
+    database: spring_data_mongodb
+    username: mongo
+    password: on14881069
