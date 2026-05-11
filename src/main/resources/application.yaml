@@ -1,9 +1,15 @@
 spring:
   application:
     name: module_10
-
-  mongodb:
-    uri: mongodb://localhost:27017
-    database: spring_data_mongodb
-    username: mongo
+  datasource:
+    url: 'jdbc:postgresql://localhost:5432/rest_api?currentSchema=calling_rest_api'
+    username: postgres
     password: on14881069
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
