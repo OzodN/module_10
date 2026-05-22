@@ -4,5 +4,5 @@ import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
 @Builder
-public record UpdateUserRequest (@NotNull Long id, String username, String email) {
+public record UpdatePostRequest(@NotNull Long id, String username, String email) {
 }

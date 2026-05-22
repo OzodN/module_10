@@ -1,8 +1,7 @@
 package dev.ozodn.module_10.post.service;
 
-import dev.ozodn.module_10.post.dto.CreateUserRequest;
-import dev.ozodn.module_10.post.dto.UserResponse;
-import dev.ozodn.module_10.post.entity.User;
+import dev.ozodn.module_10.post.dto.CreatePostRequest;
+import dev.ozodn.module_10.post.entity.Post;
 
 public interface UserService {
 
@@ -10,7 +9,7 @@ public interface UserService {
 
     UserResponse get(String id);*/
 
-    User create(CreateUserRequest create);
+    Post create(CreatePostRequest create);
 
 /*    void update(UpdatePostRequest update);
 

@@ -1,22 +1,20 @@
 package dev.ozodn.module_10.post.service;
 
-import dev.ozodn.module_10.post.event.OtpGenerateEvent;
-import dev.ozodn.module_10.post.dto.CreateUserRequest;
-import dev.ozodn.module_10.post.entity.User;
-import dev.ozodn.module_10.post.mapper.UserMapper;
-import dev.ozodn.module_10.post.repository.UserRepository;
+import dev.ozodn.module_10.post.dto.CreatePostRequest;
+import dev.ozodn.module_10.post.dto.PostResponse;
+import dev.ozodn.module_10.post.entity.Post;
+import dev.ozodn.module_10.post.mapper.PostMapper;
+import dev.ozodn.module_10.post.repository.PostRepository;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
-import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
 public class UserServiceImpl implements UserService {
 
-    private final UserRepository userRepository;
-    private final UserMapper userMapper;
-    private final ApplicationEventPublisher publisher;
+    private final PostRepository postRepository;
+    private final PostMapper postMapper;
 
 /*    @Override
     public List<UserResponse> getAll() {
@@ -34,10 +32,10 @@ public class UserServiceImpl implements UserService {
 
     @Override
     @Transactional
-    public User create(CreateUserRequest request) {
-        User user = userRepository.save(userMapper.toEntity(request));
-        publisher.publishEvent(new OtpGenerateEvent(user));
-        return user;
+    public PostResponse create(CreatePostRequest request) {
+        Post entity = postMapper.toEntity(request);
+        Post post = postRepository.save(entity);
+        return postMapper.toResponse(post);
     }
 
 /*    @Override
