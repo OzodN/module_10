@@ -3,9 +3,9 @@ spring:
     name: module_10
 
   datasource:
-    url: jdbc:h2:mem:test_db
+    url: jdbc:h2:mem:cache_db
     username: sa
-    password: sa
+    password:
 
   h2:
     console:

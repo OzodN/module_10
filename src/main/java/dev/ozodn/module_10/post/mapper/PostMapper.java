@@ -2,6 +2,7 @@ package dev.ozodn.module_10.post.mapper;
 
 import dev.ozodn.module_10.post.dto.CreatePostRequest;
 import dev.ozodn.module_10.post.dto.PostResponse;
+import dev.ozodn.module_10.post.dto.UpdatePostRequest;
 import dev.ozodn.module_10.post.entity.Post;
 import org.mapstruct.*;
 
@@ -11,4 +12,6 @@ public interface PostMapper {
     PostResponse toResponse(Post post);
 
     Post toEntity(CreatePostRequest request);
+
+    void updateEntity(UpdatePostRequest request, @MappingTarget Post post);
 }
