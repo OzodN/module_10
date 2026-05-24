@@ -14,7 +14,6 @@ import org.springframework.scheduling.annotation.EnableAsync;
 import org.springframework.web.client.RestClient;
 
 import java.net.URI;
-import java.util.Collections;
 import java.util.List;
 
 @SpringBootApplication
@@ -42,10 +41,10 @@ public class Module10Application {
         };
     }
 
-/*    @Bean // go to 'spring-simple-caching' branch to get access to this method
+    @Bean
     public CacheManager cacheManager() {
         return new ConcurrentMapCacheManager("posts");
-    }*/
+    }
 
     @Bean
     public RestClient restClient() {
