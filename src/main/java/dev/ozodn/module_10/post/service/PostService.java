@@ -4,15 +4,17 @@ import dev.ozodn.module_10.post.dto.CreatePostRequest;
 import dev.ozodn.module_10.post.dto.PostResponse;
 import dev.ozodn.module_10.post.dto.UpdatePostRequest;
 
+import java.util.List;
+
 public interface PostService {
 
-//    List<UserResponse> getAll();
+    List<PostResponse> getAll();
 
     PostResponse get(Long id);
 
     PostResponse create(CreatePostRequest create);
 
-    void update(UpdatePostRequest update);
+    PostResponse update(UpdatePostRequest update);
 
     void delete(Long id);
 }
