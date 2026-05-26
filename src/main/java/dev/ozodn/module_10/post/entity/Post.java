@@ -1,8 +1,9 @@
 package dev.ozodn.module_10.post.entity;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.Email;
 import lombok.*;
+
+import java.io.Serializable;
 
 @Entity
 @Table(name = "posts")
@@ -12,7 +13,7 @@ import lombok.*;
 @Setter
 @ToString
 @Builder
-public class Post {
+public class Post implements Serializable {
 
     @Id
 //    @GeneratedValue(strategy = GenerationType.IDENTITY)
