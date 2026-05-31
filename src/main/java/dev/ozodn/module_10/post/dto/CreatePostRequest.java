@@ -2,11 +2,9 @@ package dev.ozodn.module_10.post.dto;
 
 import lombok.*;
 
+@Data
 @NoArgsConstructor
 @AllArgsConstructor
-@Getter
-@Setter
-@ToString
 @Builder
 public class CreatePostRequest {
     private String userId;

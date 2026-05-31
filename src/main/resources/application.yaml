@@ -4,6 +4,6 @@ spring:
 
   mongodb:
     uri: mongodb://localhost:27017
-    database: spring_data_mongodb
+    database: unit_testing
     username: mongo
     password: on14881069

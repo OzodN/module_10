@@ -4,11 +4,9 @@ import lombok.*;
 
 import java.time.LocalDateTime;
 
+@Data
 @NoArgsConstructor
 @AllArgsConstructor
-@Getter
-@Setter
-@ToString
 @Builder
 public class PostResponse {
     private String id;
