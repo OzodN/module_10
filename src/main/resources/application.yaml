@@ -2,8 +2,20 @@ spring:
   application:
     name: module_10
 
-  mongodb:
-    uri: mongodb://localhost:27017
-    database: unit_testing
-    username: mongo
-    password: on14881069
+  datasource:
+    url: jdbc:h2:mem:mockito_db
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
